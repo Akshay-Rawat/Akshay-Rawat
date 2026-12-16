@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/akshay-rawat/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://akshay-rawat.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:rawatakshay428@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Akshay-Rawat"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=Akshay-Rawat&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
@@ -25,7 +26,7 @@ I'm a MERN developer who likes building tools and dashboards that solve real pro
 ```js
 const akshay = {
   role: "MERN Developer",
-  interests: ["Agentic AI", "Full-stack apps", "Problem solving"],
+  interests: ["Agentic AI", "LLMs", "RAG", "Full-stack apps", "Problem solving"],
   learning: ["System Design", "DevOps", "Scalable architecture"],
   motto: "Code smart. Debug smarter.",
 };
@@ -37,24 +38,23 @@ const akshay = {
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,python,cpp" alt="JavaScript, Python, C++" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="React, Tailwind CSS, Vite" /> |
-| **Backend & Database** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB" /> |
-| **Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,cpp" alt="JavaScript, C++" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite" alt="React, Next.js, Redux, Tailwind CSS, Vite" /> |
+| **Backend & Database** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" /> |
+| **Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman" /> |
+| **AI** | ![LLM](https://img.shields.io/badge/LLM-6E56CF?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-C2410C?style=for-the-badge) |
 
 ---
 
-<!--
 ## 🚀 Featured Projects
-Fill in your two or three best repos, then delete the comment markers around this section.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Project name](https://github.com/Akshay-Rawat/REPO) | One line on the problem it solves | React, Node.js |
-| [Project name](https://github.com/Akshay-Rawat/REPO) | One line on the problem it solves | Python |
+| [Apple Space](https://apple-space.onrender.com/) | Responsive Apple-inspired store with cart and quantity updates | React, Redux Toolkit, Tailwind CSS |
+| [P2P Chat](https://x-chat-csjv.onrender.com/) | Real-time messaging between users | MERN, Socket.IO |
 
 ---
--->
+
 
 ## 📈 GitHub Stats
 
