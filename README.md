@@ -1,16 +1,19 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Akshay%20Rawat&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MERN%20Developer%20%7C%20Agentic%20AI%20%7C%20Problem%20Solver&descAlignY=58" width="100%" alt="Akshay Rawat: MERN Developer, Agentic AI, Problem Solver" />
+  <a href="https://github.com/Akshay-Rawat"><img src="./banner.jpg" width="100%" alt="Cartoon avatar of Akshay Rawat surrounded by social icons" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code...;Building+full-stack+apps+with+MERN;Exploring+Agentic+AI;Let's+build+something+great+together!" alt="Typing animation" />
-</p>
+<h1 align="center">Hey there, I'm Akshay Rawat 👋</h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/akshay-rawat/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rawatakshay428@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Akshay-Rawat"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=Akshay-Rawat&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code...;Building+full-stack+apps+with+MERN;Exploring+Agentic+AI;Let's+build+something+great+together!" alt="Typing animation" />
 </p>
 
 ---
