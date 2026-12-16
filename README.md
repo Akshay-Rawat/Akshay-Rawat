@@ -69,6 +69,10 @@ const akshay = {
 </p>
 
 <p align="center">
+  <img src="https://ghchart.rshah.org/Akshay-Rawat" width="100%" alt="Contribution chart with month labels" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Akshay-Rawat/Akshay-Rawat/output/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
 </p>
 
