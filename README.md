@@ -67,10 +67,6 @@ const akshay = {
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-Rawat&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/Akshay-Rawat" width="100%" alt="Contribution chart with month labels" />
-</p>
-
 ---
 
 ## 🎉 Just for Fun
