@@ -52,6 +52,7 @@ const akshay = {
 | --- | --- | --- |
 | [Apple Space](https://apple-space.onrender.com/) | Responsive Apple-inspired store with cart and quantity updates | React, Redux Toolkit, Tailwind CSS |
 | [P2P Chat](https://x-chat-csjv.onrender.com/) | Real-time messaging between users | MERN, Socket.IO |
+| [F1 GPT](https://f1-gpt.onrender.com/) | AI chat assistant for Formula 1 questions | AI, LLM |
 
 ---
 
@@ -68,7 +69,7 @@ const akshay = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshay-Rawat&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/Akshay-Rawat/Akshay-Rawat/output/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
 </p>
 
 ---
